@@ -2,8 +2,8 @@
   "enabled": true,
   "username": "Deadmouse_jpeg",
   "displayName": "Noob Sensei",
-  "lastSync": "2026-12-23T01:42:43Z",
-  "count": 15,
+  "lastSync": "2026-12-23T07:54:32Z",
+  "count": 16,
   "articles": [
     {
       "id": "x-2088872725053944178",
@@ -1504,7 +1504,7 @@
       "xUrl": "https://x.com/Deadmouse_jpeg/status/2085977873538564128",
       "articleUrl": "https://x.com/i/article/2085974840159387648",
       "likes": 9,
-      "views": 2073
+      "views": 2075
     },
     {
       "id": "x-2084516281261388041",
@@ -1930,7 +1930,7 @@
       "xUrl": "https://x.com/Deadmouse_jpeg/status/2084516281261388041",
       "articleUrl": "https://x.com/i/article/2084504865146068992",
       "likes": 6,
-      "views": 1460
+      "views": 1461
     },
     {
       "id": "x-2080914975363666184",
@@ -2440,6 +2440,272 @@
       "articleUrl": "https://x.com/i/article/2079805879768285184",
       "likes": 0,
       "views": 459
+    },
+    {
+      "id": "x-2079487993669148749",
+      "title": "The Dark Side of Crypto Airdrops",
+      "dek": "How Projects Turned Testnet Farmers, Airdrop Hunters & Discord Grinders Into Free Labor For the last three years, an entire generation of crypto users believed they had cracked the code. Grind the",
+      "category": "x-articles",
+      "coverImage": "https://pbs.twimg.com/media/HNvTOlPaoAAcmU5.jpg?name=large",
+      "author": "Noob",
+      "date": "2026-07-21",
+      "readTime": 5,
+      "featured": false,
+      "tags": [
+        "x-articles",
+        "@Deadmouse_jpeg"
+      ],
+      "body": [
+        {
+          "type": "heading",
+          "text": "How Projects Turned Testnet Farmers, Airdrop Hunters & Discord Grinders Into Free Labor"
+        },
+        {
+          "type": "paragraph",
+          "text": "For the last three years, an entire generation of crypto users believed they had cracked the code."
+        },
+        {
+          "type": "paragraph",
+          "text": "Grind the testnet. Spam Discord for levels. Bridge, swap, mint worthless NFTs. Stay consistent for months."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then wait for the airdrop that would finally change your life."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2025, that dream officially died."
+        },
+        {
+          "type": "paragraph",
+          "text": "What started as a mutual exchange between early users and new projects quietly transformed into one of the most efficient free-labor systems in the history of the internet. Projects extracted millions of hours of testing, data, and engagement then filtered most of the people who did the work out of the rewards."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the full story of how it happened, who got burned, and why the old playbook no longer works."
+        },
+        {
+          "type": "paragraph",
+          "text": "1. The Original Promise (And How It Was Broken)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the early days of Uniswap, ENS, Arbitrum, and Optimism, airdrops actually rewarded real early users. You used the product, you got tokens. Simple."
+        },
+        {
+          "type": "paragraph",
+          "text": "By 2023–2024 the model mutated."
+        },
+        {
+          "type": "paragraph",
+          "text": "Projects realized they could:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Generate fake metrics for VCs and CEX listings",
+            "Stress-test their networks for free",
+            "Create the illusion of a thriving community"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "by dangling the possibility of an airdrop in front of tens of thousands of hungry farmers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users provided the labor. Projects kept the upside."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. The Biggest Offenders"
+        },
+        {
+          "type": "paragraph",
+          "text": "Monad (Late 2025)  The Final Nail"
+        },
+        {
+          "type": "paragraph",
+          "text": "Over 300 million addresses interacted with the Monad testnet. Studios ran millions of wallets. When the airdrop finally dropped, every single testnet interaction address was excluded. Only ~5,000–5,500 people under a vague “Monad Community” category (mostly NFT holders, Discord roles, and mainnet-connected wallets) received anything meaningful. Community allocation sat at roughly 3.3%."
+        },
+        {
+          "type": "paragraph",
+          "text": "The message was clear: the people who actually tested the chain were no longer valuable."
+        },
+        {
+          "type": "paragraph",
+          "text": "LayerZero (ZRO)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Users burned gas for 18 months bridging and messaging. Right before TGE the team launched one of the most aggressive Sybil hunts in history including a public “self-report” system. Over 800,000 wallets were removed. Many real multi-wallet users (people who simply practiced good security hygiene) were caught in the crossfire with zero appeal process."
+        },
+        {
+          "type": "paragraph",
+          "text": "zkSync, Linea, Starknet, Grass, Backpack"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "zkSync was widely called the most farmable airdrop ever — until the criteria quietly shifted and many long-term interactors got nothing.",
+            "Linea ran a nearly two-year Galxe Odyssey that felt like a full-time unpaid job.",
+            "Grass had people running nodes 24/7 for electricity and bandwidth, only to deliver “pennies” relative to the real costs.",
+            "Backpack spent two years farming trading volume points, then wiped accounts with sudden one-device-one-IP rules."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The pattern repeated so often it stopped being a coincidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. What Farmers Are Actually Saying on X"
+        },
+        {
+          "type": "paragraph",
+          "text": "The backlash on X has been brutal and consistent:"
+        },
+        {
+          "type": "quote",
+          "text": "“After months of testing, grinding faucets and running thousands of txns, most testnet users found out they weren’t eligible… 2025 has truly been a bad year for testnet users.”"
+        },
+        {
+          "type": "quote",
+          "text": "“The last hope for testnet users was Monad and it failed us too. I spent unlimited hours and sleepless nights… Still not eligible.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "One farmer documented grinding seven major projects (Starknet, zkSync, LayerZero, Monad, Somnia, Xion, Berachain). Almost every account received zero. No explanation. No appeal. Just a black-box decision labeled “Sybil.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most common complaints:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Zero transparency",
+            "Criteria changed after the snapshot",
+            "No appeal process",
+            "Real users punished alongside actual Sybils",
+            "Time and money completely wasted"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Discord Grinding The Other Free Labor Machine"
+        },
+        {
+          "type": "paragraph",
+          "text": "While testnets extracted on-chain activity, Discord extracted social labor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Projects installed leveling bots (MEE6, Arcane, etc.) and turned community participation into a points game:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Message every 45–60 seconds for text XP",
+            "Sit in voice channels for Voice XP",
+            "React, help newcomers, create content, invite friends"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Serious farmers ran 10–20 Discord accounts, used AI chatbots, AutoHotkey scripts, and even hired cheap grinders on Fiverr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reaching high roles (Contributor, OG, Inner Circle) often required hundreds of hours. Many of those same roles later counted for almost nothing in the final airdrop."
+        },
+        {
+          "type": "paragraph",
+          "text": "The result? Discord servers filled with “gm” spam, empty conversations, and mercenary energy  while projects got beautiful engagement metrics to show investors."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. The Real Cost"
+        },
+        {
+          "type": "paragraph",
+          "text": "This system created three clear losers:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Retail farmers especially those from developing countries who treated airdrop hunting as a full-time job.",
+            "Genuine early believers who actually tested products and gave feedback.",
+            "The culture itself communities became extractive instead of collaborative."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile the winners stayed the same: teams, VCs, and a small group of sophisticated multi-wallet operators who understood how to game the new anti-Sybil systems."
+        },
+        {
+          "type": "paragraph",
+          "text": "6. Where We Are Now (Mid-2026)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The golden age of “just farm the testnet and get paid” is over."
+        },
+        {
+          "type": "paragraph",
+          "text": "Projects have learned that pure activity metrics are cheap to fake and expensive to reward. The new meta is shifting toward:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Quality contribution over quantity",
+            "On-chain + social + content signals",
+            "Stricter proof-of-humanity and clustering detection",
+            "Smaller, more targeted community allocations"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most pure testnet and Discord grinders will continue to get filtered. The people who still win are those who combine real usage, genuine relationships, and content that actually moves the ecosystem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Final Thought"
+        },
+        {
+          "type": "paragraph",
+          "text": "Airdrops were never free money. They were always a transfer of value  from the people doing the work to the people designing the rules."
+        },
+        {
+          "type": "paragraph",
+          "text": "The only question left is whether the next generation of farmers will keep playing the same game… or finally demand better terms."
+        },
+        {
+          "type": "paragraph",
+          "text": "What about you?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Have you been burned by a testnet or Discord grind that ended in zero? Which project disappointed you the most?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Drop your story below. The replies on this one are going to be gold."
+        }
+      ],
+      "source": "x",
+      "xStatusId": "2079487993669148749",
+      "xArticleId": "2079481836858925056",
+      "xUrl": "https://x.com/Deadmouse_jpeg/status/2079487993669148749",
+      "articleUrl": "https://x.com/i/article/2079481836858925056",
+      "likes": 0,
+      "views": 388
     },
     {
       "id": "x-2078757179172278617",
@@ -3092,7 +3358,7 @@
       "xUrl": "https://x.com/Deadmouse_jpeg/status/2078391497687269414",
       "articleUrl": "https://x.com/i/article/2078388348398534656",
       "likes": 4,
-      "views": 1689
+      "views": 1690
     },
     {
       "id": "x-2078128754002739280",
