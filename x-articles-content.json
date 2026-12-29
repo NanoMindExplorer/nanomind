@@ -2,8 +2,8 @@
   "enabled": true,
   "username": "Deadmouse_jpeg",
   "displayName": "Noob Sensei",
-  "lastSync": "2026-12-28T16:16:36Z",
-  "count": 16,
+  "lastSync": "2026-12-29T00:40:50Z",
+  "count": 15,
   "articles": [
     {
       "id": "x-2088872725053944178",
@@ -1504,7 +1504,7 @@
       "xUrl": "https://x.com/Deadmouse_jpeg/status/2085977873538564128",
       "articleUrl": "https://x.com/i/article/2085974840159387648",
       "likes": 9,
-      "views": 2112
+      "views": 2115
     },
     {
       "id": "x-2084516281261388041",
@@ -1930,261 +1930,7 @@
       "xUrl": "https://x.com/Deadmouse_jpeg/status/2084516281261388041",
       "articleUrl": "https://x.com/i/article/2084504865146068992",
       "likes": 6,
-      "views": 1489
-    },
-    {
-      "id": "x-2080914975363666184",
-      "title": "I Dissected the Official X Algorithm Source Code",
-      "dek": "Here’s Exactly How Ranking Works in 2026 The practical consequence is structural. Content shown to existing followers faces a lower effective quality bar. Content that needs to reach new people",
-      "category": "x-articles",
-      "coverImage": "https://pbs.twimg.com/media/HODdnGGawAAbWx8.jpg?name=large",
-      "author": "Noob",
-      "date": "2026-07-25",
-      "readTime": 7,
-      "featured": false,
-      "tags": [
-        "x-articles",
-        "@Deadmouse_jpeg"
-      ],
-      "body": [
-        {
-          "type": "heading",
-          "text": "Here’s Exactly How Ranking Works in 2026"
-        },
-        {
-          "type": "paragraph",
-          "text": "The practical consequence is structural. Content shown to existing followers faces a lower effective quality bar. Content that needs to reach new people must overcome both the retrieval threshold and the explicit out-of-network penalty. This is why consistent topical identity and high signal quality matter disproportionately for growth beyond one’s current audience."
-        },
-        {
-          "type": "paragraph",
-          "text": "Home Mixer: the orchestration layer"
-        },
-        {
-          "type": "paragraph",
-          "text": "The entire request is coordinated by Home Mixer. The pipeline runs in roughly this order:"
-        },
-        {
-          "type": "list",
-          "ordered": true,
-          "items": [
-            "Query hydration : load the user’s recent action sequence and social graph features",
-            "Candidate sourcing : pull from Thunder and Phoenix Retrieval",
-            "Candidate hydration : attach post text, media metadata, author information, video duration, engagement counts, language, and other features",
-            "Pre-scoring filters : remove posts that should never be ranked",
-            "Scoring : Phoenix predictions → weighted combination → author diversity adjustment → out-of-network adjustment",
-            "Selection : sort by final score and take the top K",
-            "Post-selection filters : final visibility and conversation deduplication checks"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "The system is deliberately modular. New sources, hydrators, filters, and scorers can be added without rewriting the core loop. This composability is one reason the open-source release is useful: the architecture itself reveals the priorities of the production system."
-        },
-        {
-          "type": "paragraph",
-          "text": "Phoenix ranking: multi-action prediction with candidate isolation"
-        },
-        {
-          "type": "paragraph",
-          "text": "The heart of ranking is Phoenix, a transformer model adapted from Grok. Two design decisions are especially important."
-        },
-        {
-          "type": "paragraph",
-          "text": "Candidate isolation"
-        },
-        {
-          "type": "paragraph",
-          "text": "Candidate isolation During inference, candidates are prevented from attending to one another through a strict attention mask. Each post is scored solely against the user’s history and features. The score of one post does not depend on which other posts happen to be in the same batch. This makes scores stable and cacheable, and it removes a class of competitive artifacts that existed in earlier systems."
-        },
-        {
-          "type": "paragraph",
-          "text": "Multi-action prediction"
-        },
-        {
-          "type": "paragraph",
-          "text": "Phoenix does not output a single relevance score. It predicts the probability of 19 distinct actions for every candidate. The final ranking score is a weighted sum of those probabilities:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Final Score = Σ (weightᵢ × P(actionᵢ))"
-        },
-        {
-          "type": "paragraph",
-          "text": "Positive actions increase the score. Negative actions decrease it. The model is trained to anticipate both."
-        },
-        {
-          "type": "paragraph",
-          "text": "The actions include (among others):"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "favorite (like)",
-            "reply",
-            "retweet / repost",
-            "quote and quoted click",
-            "click",
-            "photo expand",
-            "profile click",
-            "follow author",
-            "video view / video quality view (only if duration exceeds a minimum threshold)",
-            "share, share via DM, share via copy link",
-            "dwell (binary) and dwell time (continuous)",
-            "not interested",
-            "block author",
-            "mute author",
-            "report"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Because negative actions carry negative weights, a post that generates large volumes of replies but also large volumes of “Not Interested,” mutes, or reports can receive a net-negative contribution from the engagement it produces. This is a direct mathematical reason why certain styles of controversy underperform over time even when they appear to generate high raw engagement."
-        },
-        {
-          "type": "paragraph",
-          "text": "Author diversity decay"
-        },
-        {
-          "type": "paragraph",
-          "text": "The system applies an explicit decay to repeated authors within a single feed response. The multiplier for the n-th post from the same author follows a form roughly equivalent to:"
-        },
-        {
-          "type": "paragraph",
-          "text": "multiplier = (1 − floor) × decayⁿ + floor"
-        },
-        {
-          "type": "paragraph",
-          "text": "The first post from an author in a given batch receives full weight. Subsequent posts are progressively attenuated. The practical effect is that flooding a user’s feed with multiple posts in a short window actively reduces the ranking strength of the later posts."
-        },
-        {
-          "type": "paragraph",
-          "text": "Creators who post several times in rapid succession are structurally disadvantaged relative to those who space higher-quality posts across time."
-        },
-        {
-          "type": "paragraph",
-          "text": "The real discovery window is approximately 80 hours"
-        },
-        {
-          "type": "paragraph",
-          "text": "A widespread assumption among creators is that a post’s fate is sealed within the first hour or two. The code contradicts this."
-        },
-        {
-          "type": "paragraph",
-          "text": "The constant POST_AGE_MAX_MINUTES is set to 4800 — eighty hours. Within this window the system retains fine-grained recency signals. After the window, posts move into an overflow bucket. They remain eligible for retrieval and ranking, but they lose the precision of age-based differentiation."
-        },
-        {
-          "type": "paragraph",
-          "text": "High-quality posts therefore have a multi-day runway. Prematurely declaring a post “dead” after ninety minutes is one of the more common ways creators abandon content that still had distribution potential."
-        },
-        {
-          "type": "paragraph",
-          "text": "Grox: content understanding that runs in parallel"
-        },
-        {
-          "type": "paragraph",
-          "text": "Engagement prediction is only part of the system. A separate service called Grox handles content understanding. It performs several distinct jobs:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Quality scoring and explicit “slop” detection (low-effort or generic AI-generated content)",
-            "Multimodal embedding that incorporates text, images, and the automatic speech recognition transcript of videos",
-            "Spam detection with stricter scrutiny applied to replies from low-follower accounts",
-            "Reply quality scoring",
-            "Policy and safety enforcement (PTOS)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Because the speech transcript is part of the content embedding, videos that rely solely on on-screen text without spoken narration lose a meaningful semantic signal. The model can “read” what is said aloud."
-        },
-        {
-          "type": "paragraph",
-          "text": "Grox therefore acts as both a quality gate and a semantic enricher before or alongside the main ranking model."
-        },
-        {
-          "type": "paragraph",
-          "text": "Cold-start and topic retrieval"
-        },
-        {
-          "type": "paragraph",
-          "text": "Users with short engagement histories are routed to specialized inference paths and can receive candidates via topic-based retrieval rather than pure behavioral similarity. This creates a structural advantage for accounts whose content is consistently and clearly categorizable. Vague or constantly shifting topical identities receive less benefit from this pathway."
-        },
-        {
-          "type": "paragraph",
-          "text": "Filters that can eliminate posts regardless of predicted engagement"
-        },
-        {
-          "type": "paragraph",
-          "text": "Even a high-scoring post can be removed by filters that run before or after scoring. Pre-scoring filters remove duplicates, posts that are too old, the viewer’s own posts, content from blocked or muted authors, posts containing muted keywords, previously served posts, and ineligible subscription content. Post-selection filters handle visibility (deleted, spam, violence, etc.) and conversation deduplication."
-        },
-        {
-          "type": "paragraph",
-          "text": "Identical or near-identical reposts are particularly vulnerable to hard deduplication. The system is designed to avoid showing the same content repeatedly."
-        },
-        {
-          "type": "paragraph",
-          "text": "What remains unknown"
-        },
-        {
-          "type": "paragraph",
-          "text": "The open-source release reveals architecture and logic, not production parameters. The exact numerical weights for each action, the precise value of the out-of-network factor, internal thresholds, and the prompts used by Grox for quality and slop detection are not published. Claims that assign specific multipliers to likes versus shares versus follows are not grounded in the public code."
-        },
-        {
-          "type": "paragraph",
-          "text": "Implications that actually align with the system"
-        },
-        {
-          "type": "paragraph",
-          "text": "The durable strategies follow directly from the mechanics:"
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "Content that produces genuine dwell time and shares is structurally preferred over content that produces only low-effort likes.",
-            "Patterns that reliably generate Not Interested, mute, or report signals are actively penalized.",
-            "Clear, consistent topical identity improves both retrieval for new users and long-term model understanding of the account.",
-            "Visuals should carry information; decorative or generic images risk lower quality scores from Grox.",
-            "Video should contain spoken substance because the transcript is part of the embedding.",
-            "Spacing posts avoids author-diversity decay within individual feed sessions.",
-            "Identical reposts are filtered; the system does not reward simple duplication."
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "The model has observed the actions users take — positive and negative — and predicts the same actions for future candidates. The only sustainable advantage is producing content that reliably elicits the positive actions the model is measuring while avoiding the negative ones."
-        },
-        {
-          "type": "paragraph",
-          "text": "Closing"
-        },
-        {
-          "type": "paragraph",
-          "text": "The current X For You algorithm is more transparent than most large-scale recommendation systems because the core architecture is public. It is also less gameable than its predecessors because the heavy lifting is performed by a transformer that has been trained on real behavioral sequences rather than on a list of hand-written rules."
-        },
-        {
-          "type": "paragraph",
-          "text": "Understanding the dual candidate paths, the multi-action scoring formula, the active subtraction of negative signals, the author diversity decay, the eighty-hour discovery window, and the parallel content-understanding layer removes a large amount of mythology that still circulates among creators."
-        },
-        {
-          "type": "paragraph",
-          "text": "The system rewards content that people actually want to spend time with, share, and return to. Everything else is secondary."
-        },
-        {
-          "type": "paragraph",
-          "text": "Source: the official open-source repository at github.com/xai-org/x-algorithm."
-        }
-      ],
-      "source": "x",
-      "xStatusId": "2080914975363666184",
-      "xArticleId": "2080906589771538432",
-      "xUrl": "https://x.com/Deadmouse_jpeg/status/2080914975363666184",
-      "articleUrl": "https://x.com/i/article/2080906589771538432",
-      "likes": 5,
-      "views": 679
+      "views": 1492
     },
     {
       "id": "x-2080309949025136833",
@@ -3358,7 +3104,7 @@
       "xUrl": "https://x.com/Deadmouse_jpeg/status/2078391497687269414",
       "articleUrl": "https://x.com/i/article/2078388348398534656",
       "likes": 4,
-      "views": 1696
+      "views": 1697
     },
     {
       "id": "x-2078128754002739280",
